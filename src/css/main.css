@@ -1,1 +1,22 @@
-/* Your CSS here. */
+#picture {
+    width: 150px;
+    height: 150px;
+}
+
+#bio {
+    text-align: left;
+}
+
+#container {
+    width: 450px;
+    height: 450px;
+    background-color: gray;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
